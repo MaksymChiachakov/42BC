@@ -5,7 +5,7 @@ A minimal Web3 guestbook built on Base Sepolia.
 
 ## Features
 
-- Connect wallet with RainbowKit
+- Connect wallet with RubbyWallet
 - Write a message on-chain
 - Emits a Posted event
 - Built with React, Vite, Wagmi and Viem
