@@ -14,7 +14,8 @@ A minimal Web3 guestbook built on Base Sepolia.
 
 The contract allows anyone to publish a message on-chain.
 
-```solidity
+```
+solidity
 event Posted(address indexed who, string message, uint256 timestamp);
 ````
 
@@ -29,5 +30,3 @@ pnpm dev
 
 Base Sepolia (84532)
 
-```
-```
